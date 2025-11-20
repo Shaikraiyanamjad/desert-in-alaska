@@ -8,7 +8,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -31,134 +31,144 @@
 
     <!-- Header/Navigation -->
     <header class="bg-white/80 backdrop-blur-md shadow-lg sticky top-0 z-50">
-    <nav class="container mx-auto px-4 py-4">
-        <div class="flex justify-between items-center">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
 
-            <!-- Logo -->
-            <div class="flex items-center space-x-2">
-                <img src="./images/logo/logo.png" alt="Desert in Alaska" class="h-16 drop-shadow-md hover:scale-105 transition-transform duration-300">
-            </div>
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <img src="./images/logo/logo.png" alt="Desert in Alaska"
+                        class="h-16 drop-shadow-md hover:scale-105 transition-transform duration-300">
+                </div>
 
-            <!-- Desktop Menu -->
-            <div class="hidden lg:flex items-center space-x-8">
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-8">
 
-                <a href="#home" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Home</a>
-                <a href="#about" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">About</a>
-                <a href="#services" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Services</a>
-                <a href="#products" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Products</a>
-                <a href="#testimonials" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Testimonials</a>
-                <a href="#blog" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Blog</a>
-                <a href="#contact" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Contact</a>
+                    <a href="#home"
+                        class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Home</a>
+                    <a href="#about"
+                        class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">About</a>
+                    <a href="#services"
+                        class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Services</a>
+                    <a href="#products"
+                        class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Products</a>
+                    <a href="#testimonials"
+                        class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Testimonials</a>
+                    <a href="#blog"
+                        class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Blog</a>
+                    <a href="#contact"
+                        class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Contact</a>
 
-                <!-- Cart Button -->
-                <button onclick="toggleCart()"
-                    class="relative bg-[#4292bc] text-white px-4 py-2 rounded-lg hover:bg-[#111827] transition shadow-md hover:shadow-lg transform hover:-translate-y-1">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span id="cartCount"
-                        class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold shadow-md">0</span>
+                    <!-- Cart Button -->
+                    <button onclick="toggleCart()"
+                        class="relative bg-[#4292bc] text-white px-4 py-2 rounded-lg hover:bg-[#111827] transition shadow-md hover:shadow-lg transform hover:-translate-y-1">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span id="cartCount"
+                            class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold shadow-md">0</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <button onclick="toggleMobileMenu()" class="lg:hidden text-gray-700 hover:text-[#4292bc] transition">
+                    <i class="fas fa-bars text-2xl"></i>
                 </button>
             </div>
 
-            <!-- Mobile Toggle -->
-            <button onclick="toggleMobileMenu()" class="lg:hidden text-gray-700 hover:text-[#4292bc] transition">
-                <i class="fas fa-bars text-2xl"></i>
-            </button>
-        </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu"
+                class="hidden lg:hidden mt-4 pb-4 bg-white/90 backdrop-blur-md rounded-lg shadow-md p-4 space-y-2">
 
-        <!-- Mobile Menu -->
-        <div id="mobileMenu" class="hidden lg:hidden mt-4 pb-4 bg-white/90 backdrop-blur-md rounded-lg shadow-md p-4 space-y-2">
-
-            <a href="#home" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Home</a>
-            <a href="#about" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">About</a>
-            <a href="#services" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Services</a>
-            <a href="#products" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Products</a>
-            <a href="#testimonials" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Testimonials</a>
-            <a href="#blog" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Blog</a>
-            <a href="#contact" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Contact</a>
-        </div>
-    </nav>
-</header>
+                <a href="#home" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Home</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">About</a>
+                <a href="#services" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Services</a>
+                <a href="#products" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Products</a>
+                <a href="#testimonials"
+                    class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Testimonials</a>
+                <a href="#blog" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Blog</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Contact</a>
+            </div>
+        </nav>
+    </header>
 
 
     <!-- Hero Section -->
- <section class="relative h-screen w-full overflow-hidden">
+    <section class="relative h-screen w-full overflow-hidden">
 
-    <!-- Slider -->
-    <div class="swiper heroSlider h-full">
+        <!-- Slider -->
+        <div class="swiper heroSlider h-full">
 
-        <div class="swiper-wrapper">
+            <div class="swiper-wrapper">
 
-            <!-- Slide 1 -->
-            <div class="swiper-slide">
-                <div class="relative h-screen bg-cover bg-center flex items-center"
-                    style="background-image: url('./images/slider-imgs/banner3.jpg')">
-                    
-                    <div class="absolute inset-0 bg-black/50"></div>
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="relative h-screen bg-cover bg-center flex items-center"
+                        style="background-image: url('./images/slider-imgs/banner3.jpg')">
 
-                    <div class="relative z-10 container mx-auto px-6 text-white">
-                        <h1 class="text-4xl md:text-6xl font-bold mb-4">Your Comfort is Our Priority</h1>
-                        <p class="text-lg md:text-2xl mb-6">Heating & Cooling Solutions Since 1997</p>
+                        <div class="absolute inset-0 bg-black/50"></div>
 
-                        <div class="flex flex-wrap gap-4">
+                        <div class="relative z-10 container mx-auto px-6 text-white">
+                            <h1 class="text-4xl md:text-6xl font-bold mb-4">Your Comfort is Our Priority</h1>
+                            <p class="text-lg md:text-2xl mb-6">Heating & Cooling Solutions Since 1997</p>
+
+                            <div class="flex flex-wrap gap-4">
+                                <a href="#contact"
+                                    class="bg-white text-[#111827] px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+                                    Get Free Quote
+                                </a>
+
+                                <a href="#services"
+                                    class="border border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-[#111827] transition">
+                                    Our Services
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="relative h-screen bg-cover bg-center flex items-center"
+                        style="background-image: url('./images/slider-imgs/banner1.jpg')">
+
+                        <div class="absolute inset-0 bg-black/50"></div>
+
+                        <div class="relative z-10 container mx-auto px-6 text-white">
+                            <h1 class="text-4xl md:text-6xl font-bold mb-4">Reliable HVAC Installation</h1>
+                            <p class="text-lg md:text-2xl mb-6">Fast, Trusted & Affordable</p>
+
                             <a href="#contact"
-                               class="bg-white text-[#111827] px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
-                                Get Free Quote
-                            </a>
-
-                            <a href="#services"
-                               class="border border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-[#111827] transition">
-                                Our Services
+                                class="bg-[#4292bc] px-6 py-3 rounded-lg font-semibold hover:bg-[#111827] transition">
+                                Schedule Today
                             </a>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- Slide 2 -->
-            <div class="swiper-slide">
-                <div class="relative h-screen bg-cover bg-center flex items-center"
-                    style="background-image: url('./images/slider-imgs/banner1.jpg')">
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="relative h-screen bg-cover bg-center flex items-center"
+                        style="background-image: url('./images/slider-imgs/banner2.jpg')">
 
-                    <div class="absolute inset-0 bg-black/50"></div>
+                        <div class="absolute inset-0 bg-black/50"></div>
 
-                    <div class="relative z-10 container mx-auto px-6 text-white">
-                        <h1 class="text-4xl md:text-6xl font-bold mb-4">Reliable HVAC Installation</h1>
-                        <p class="text-lg md:text-2xl mb-6">Fast, Trusted & Affordable</p>
+                        <div class="relative z-10 container mx-auto px-6 text-white">
+                            <h1 class="text-4xl md:text-6xl font-bold mb-4">Emergency HVAC Repair</h1>
+                            <p class="text-lg md:text-2xl mb-6">Available 24/7 – Call Anytime</p>
 
-                        <a href="#contact"
-                           class="bg-[#4292bc] px-6 py-3 rounded-lg font-semibold hover:bg-[#111827] transition">
-                            Schedule Today
-                        </a>
+                            <a href="#contact"
+                                class="bg-white text-[#111827] px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+                                Call Now
+                            </a>
+                        </div>
                     </div>
                 </div>
+
             </div>
 
-            <!-- Slide 3 -->
-            <div class="swiper-slide">
-                <div class="relative h-screen bg-cover bg-center flex items-center"
-                    style="background-image: url('./images/slider-imgs/banner2.jpg')">
-
-                    <div class="absolute inset-0 bg-black/50"></div>
-
-                    <div class="relative z-10 container mx-auto px-6 text-white">
-                        <h1 class="text-4xl md:text-6xl font-bold mb-4">Emergency HVAC Repair</h1>
-                        <p class="text-lg md:text-2xl mb-6">Available 24/7 – Call Anytime</p>
-
-                        <a href="#contact"
-                           class="bg-white text-[#111827] px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
-                            Call Now
-                        </a>
-                    </div>
-                </div>
-            </div>
-
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
         </div>
 
-        <!-- Pagination -->
-        <div class="swiper-pagination"></div>
-    </div>
-
-</section>
+    </section>
 
 
 
@@ -194,6 +204,176 @@
                         <div class="text-center">
                             <div class="text-4xl font-bold text-[#4292bc] mb-2">100%</div>
                             <div class="text-gray-600">Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-2 md:py-2 lg:py-3 text-xs md:text-sm0 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Our Products</h2>
+                <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">High-quality HVAC equipment and accessories</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/eco-cool.jpg" alt="AC Unit" class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Central AC Unit</h3>
+                        <p class="text-gray-600 mb-4 text-sm">High-efficiency central air conditioning system</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$2,499</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/gas-furnace.jpg" alt="Furnace"
+                        class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Gas Furnace</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Energy-efficient gas heating system</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$1,899</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/thermostat.jpg" alt="Thermostat"
+                        class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Smart Thermostat</h3>
+                        <p class="text-gray-600 mb-4 text-sm">WiFi-enabled programmable thermostat</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$249</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/air-purifier.jpg" alt="Air Purifier"
+                        class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Air Purifier</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Advanced filtration system for cleaner indoor air</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$349</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 1 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/eco-cool.jpg" alt="AC Unit" class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Central AC Unit</h3>
+                        <p class="text-gray-600 mb-4 text-sm">High-efficiency central air conditioning system</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$2,499</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/gas-furnace.jpg" alt="Furnace"
+                        class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Gas Furnace</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Energy-efficient gas heating system</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$1,899</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/thermostat.jpg" alt="Thermostat"
+                        class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Smart Thermostat</h3>
+                        <p class="text-gray-600 mb-4 text-sm">WiFi-enabled programmable thermostat</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$249</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div
+                    class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+                    <img src="./images/products/air-purifier.jpg" alt="Air Purifier"
+                        class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#111827] mb-2">Air Purifier</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Advanced filtration system for cleaner indoor air</p>
+                        <div class="text-3xl font-bold text-[#4292bc] mb-4">$349</div>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add
+                                to Cart</button>
+                            <button
+                                class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy
+                                Now</button>
                         </div>
                     </div>
                 </div>
@@ -268,233 +448,124 @@
         </div>
     </section>
 
-    <!-- Products Section -->
-  <section id="products" class="py-2 md:py-2 lg:py-3 text-xs md:text-sm0 bg-white">
-  <div class="container mx-auto px-4">
-    <div class="text-center mb-16">
-      <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Our Products</h2>
-      <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
-      <p class="text-gray-600 text-lg max-w-2xl mx-auto">High-quality HVAC equipment and accessories</p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-      <!-- Product 1 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/eco-cool.jpg" alt="AC Unit" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Central AC Unit</h3>
-          <p class="text-gray-600 mb-4 text-sm">High-efficiency central air conditioning system</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$2,499</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Product 2 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/gas-furnace.jpg" alt="Furnace" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Gas Furnace</h3>
-          <p class="text-gray-600 mb-4 text-sm">Energy-efficient gas heating system</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$1,899</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Product 3 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/thermostat.jpg" alt="Thermostat" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Smart Thermostat</h3>
-          <p class="text-gray-600 mb-4 text-sm">WiFi-enabled programmable thermostat</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$249</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Product 4 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/air-purifier.jpg" alt="Air Purifier" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Air Purifier</h3>
-          <p class="text-gray-600 mb-4 text-sm">Advanced filtration system for cleaner indoor air</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$349</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-      <!-- Product 1 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/eco-cool.jpg" alt="AC Unit" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Central AC Unit</h3>
-          <p class="text-gray-600 mb-4 text-sm">High-efficiency central air conditioning system</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$2,499</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Product 2 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/gas-furnace.jpg" alt="Furnace" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Gas Furnace</h3>
-          <p class="text-gray-600 mb-4 text-sm">Energy-efficient gas heating system</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$1,899</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Product 3 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/thermostat.jpg" alt="Thermostat" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Smart Thermostat</h3>
-          <p class="text-gray-600 mb-4 text-sm">WiFi-enabled programmable thermostat</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$249</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Product 4 -->
-      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
-        <img src="./images/products/air-purifier.jpg" alt="Air Purifier" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <h3 class="text-xl font-bold text-[#111827] mb-2">Air Purifier</h3>
-          <p class="text-gray-600 mb-4 text-sm">Advanced filtration system for cleaner indoor air</p>
-          <div class="text-3xl font-bold text-[#4292bc] mb-4">$349</div>
-          <div class="flex gap-2">
-            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
-            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
     <!-- Testimonials Section -->
     <section id="testimonials" class="py-20 bg-gradient-to-br from-[#4292bc] to-[#804534]">
-  <div class="container mx-auto px-4">
-    <div class="text-center mb-16">
-      <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">What Our Clients Say</h2>
-      <div class="w-24 h-1 bg-white mx-auto"></div>
-    </div>
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">What Our Clients Say</h2>
+                <div class="w-24 h-1 bg-white mx-auto"></div>
+            </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-      <!-- Card 1 -->
-      <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
-        <div class="flex items-center mb-4 text-yellow-400 text-lg">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-        </div>
-        <p class="text-gray-600 mb-6 italic">"Desert in Alaska installed our new AC system and the service was exceptional. Professional, punctual, and reasonably priced. Highly recommend!"</p>
-        <div class="flex items-center">
-          <div class="w-12 h-12 bg-[#4292bc] rounded-full flex items-center justify-center text-white font-bold mr-4">JD</div>
-          <div>
-            <div class="font-bold text-[#111827]">John Davis</div>
-            <div class="text-gray-500 text-sm">Homeowner</div>
-          </div>
-        </div>
-      </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
+                    <div class="flex items-center mb-4 text-yellow-400 text-lg">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Desert in Alaska installed our new AC system and the service
+                        was exceptional. Professional, punctual, and reasonably priced. Highly recommend!"</p>
+                    <div class="flex items-center">
+                        <div
+                            class="w-12 h-12 bg-[#4292bc] rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            JD</div>
+                        <div>
+                            <div class="font-bold text-[#111827]">John Davis</div>
+                            <div class="text-gray-500 text-sm">Homeowner</div>
+                        </div>
+                    </div>
+                </div>
 
-      <!-- Card 2 -->
-      <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
-        <div class="flex items-center mb-4 text-yellow-400 text-lg">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-        </div>
-        <p class="text-gray-600 mb-6 italic">"Fast response time for emergency furnace repair. They had us up and running in no time. Great customer service!"</p>
-        <div class="flex items-center">
-          <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold mr-4">SM</div>
-          <div>
-            <div class="font-bold text-[#111827]">Sarah Martinez</div>
-            <div class="text-gray-500 text-sm">Business Owner</div>
-          </div>
-        </div>
-      </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
+                    <div class="flex items-center mb-4 text-yellow-400 text-lg">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Fast response time for emergency furnace repair. They had us
+                        up and running in no time. Great customer service!"</p>
+                    <div class="flex items-center">
+                        <div
+                            class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            SM</div>
+                        <div>
+                            <div class="font-bold text-[#111827]">Sarah Martinez</div>
+                            <div class="text-gray-500 text-sm">Business Owner</div>
+                        </div>
+                    </div>
+                </div>
 
-      <!-- Card 3 -->
-      <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
-        <div class="flex items-center mb-4 text-yellow-400 text-lg">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
+                    <div class="flex items-center mb-4 text-yellow-400 text-lg">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Been using Desert in Alaska for years. Their maintenance plans
+                        keep our HVAC system running perfectly. Trustworthy and reliable!"</p>
+                    <div class="flex items-center">
+                        <div
+                            class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            RW</div>
+                        <div>
+                            <div class="font-bold text-[#111827]">Robert Williams</div>
+                            <div class="text-gray-500 text-sm">Property Manager</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <p class="text-gray-600 mb-6 italic">"Been using Desert in Alaska for years. Their maintenance plans keep our HVAC system running perfectly. Trustworthy and reliable!"</p>
-        <div class="flex items-center">
-          <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold mr-4">RW</div>
-          <div>
-            <div class="font-bold text-[#111827]">Robert Williams</div>
-            <div class="text-gray-500 text-sm">Property Manager</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
     <!-- Blog Section -->
     <section id="blog" class="py-20 bg-gray-50">
-  <div class="container mx-auto px-4">
-    <div class="text-center mb-16">
-      <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Latest Blog Posts</h2>
-      <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
-      <p class="text-gray-600 text-lg max-w-2xl mx-auto">Tips, news, and insights about HVAC systems</p>
-    </div>
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Latest Blog Posts</h2>
+                <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Tips, news, and insights about HVAC systems</p>
+            </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-      <!-- Blog 1 -->
-      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
-        <img src="./images/products/eco-cool.jpg" alt="Blog 1" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <div class="text-[#4292bc] text-sm font-semibold mb-2">November 15, 2025</div>
-          <h3 class="text-xl font-bold text-[#111827] mb-3">5 Signs Your Furnace Needs Maintenance</h3>
-          <p class="text-gray-600 mb-4">Learn the warning signs that indicate your furnace needs professional attention before winter arrives.</p>
-          <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
-        </div>
-      </article>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog 1 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
+                    <img src="./images/products/eco-cool.jpg" alt="Blog 1" class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <div class="text-[#4292bc] text-sm font-semibold mb-2">November 15, 2025</div>
+                        <h3 class="text-xl font-bold text-[#111827] mb-3">5 Signs Your Furnace Needs Maintenance</h3>
+                        <p class="text-gray-600 mb-4">Learn the warning signs that indicate your furnace needs
+                            professional attention before winter arrives.</p>
+                        <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
+                    </div>
+                </article>
 
-      <!-- Blog 2 -->
-      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
-        <img src="./images/products/gas-furnace.jpg" alt="Blog 2" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <div class="text-[#4292bc] text-sm font-semibold mb-2">November 10, 2025</div>
-          <h3 class="text-xl font-bold text-[#111827] mb-3">How to Improve Home Energy Efficiency</h3>
-          <p class="text-gray-600 mb-4">Simple tips to reduce energy consumption and lower your utility bills this winter season.</p>
-          <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
-        </div>
-      </article>
+                <!-- Blog 2 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
+                    <img src="./images/products/gas-furnace.jpg" alt="Blog 2"
+                        class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <div class="text-[#4292bc] text-sm font-semibold mb-2">November 10, 2025</div>
+                        <h3 class="text-xl font-bold text-[#111827] mb-3">How to Improve Home Energy Efficiency</h3>
+                        <p class="text-gray-600 mb-4">Simple tips to reduce energy consumption and lower your utility
+                            bills this winter season.</p>
+                        <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
+                    </div>
+                </article>
 
-      <!-- Blog 3 -->
-      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
-        <img src="./images/products/thermostat.jpg" alt="Blog 3" class="w-full h-64 md:h-56 object-cover" />
-        <div class="p-6">
-          <div class="text-[#4292bc] text-sm font-semibold mb-2">November 5, 2025</div>
-          <h3 class="text-xl font-bold text-[#111827] mb-3">The Benefits of Smart Thermostats</h3>
-          <p class="text-gray-600 mb-4">Discover how upgrading to a smart thermostat can save money and improve comfort.</p>
-          <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
+                <!-- Blog 3 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
+                    <img src="./images/products/thermostat.jpg" alt="Blog 3" class="w-full h-64 md:h-56 object-cover" />
+                    <div class="p-6">
+                        <div class="text-[#4292bc] text-sm font-semibold mb-2">November 5, 2025</div>
+                        <h3 class="text-xl font-bold text-[#111827] mb-3">The Benefits of Smart Thermostats</h3>
+                        <p class="text-gray-600 mb-4">Discover how upgrading to a smart thermostat can save money and
+                            improve comfort.</p>
+                        <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
+                    </div>
+                </article>
+            </div>
         </div>
-      </article>
-    </div>
-  </div>
-</section>
+    </section>
 
     <!-- Contact Section -->
     <section id="contact" class="py-20 bg-white">
@@ -595,8 +666,7 @@
         <div class="container mx-auto px-4">
             <div class="grid md:grid-cols-4 gap-8 mb-8">
                 <div>
-                    <img src="./images/logo/logo.png" alt="Desert in Alaska"
-                        class="h-16 mb-4 ">
+                    <img src="./images/logo/logo.png" alt="Desert in Alaska" class="h-16 mb-4 ">
                     <p class="text-gray-400 mb-4">Your trusted HVAC partner since 1997. Excellence in heating and
                         cooling solutions.</p>
                     <div class="flex space-x-4">
@@ -647,17 +717,12 @@
                     <h4 class="text-xl font-bold mb-4">Newsletter</h4>
                     <p class="text-gray-400 mb-4">Subscribe to get special offers and HVAC tips!</p>
                     <form onsubmit="handleNewsletter(event)" class="flex">
-                       <input 
-        type="email" 
-        placeholder="Your email"
-        class="flex-1 min-w-0 px-4 py-2 rounded-l-lg text-[#111827] focus:outline-none"
-    >
-    <button 
-        type="submit" 
-        class="flex-shrink-0 bg-[#4292bc] px-4 py-2 rounded-r-lg hover:bg-[#111827] transition"
-    >
-        <i class="fas fa-paper-plane"></i>
-    </button>
+                        <input type="email" placeholder="Your email"
+                            class="flex-1 min-w-0 px-4 py-2 rounded-l-lg text-[#111827] focus:outline-none">
+                        <button type="submit"
+                            class="flex-shrink-0 bg-[#4292bc] px-4 py-2 rounded-r-lg hover:bg-[#111827] transition">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
                     </form>
                 </div>
             </div>
@@ -695,21 +760,21 @@
     <script src="main.js"></script>
 
     <!-- /* slider  */ -->
-     <script>
-    const heroSlider = new Swiper('.heroSlider', {
-        loop: true,
-        effect: 'fade',
-        fadeEffect: { crossFade: true },
-        autoplay: {
-            delay: 3500,
-            disableOnInteraction: false,
-        },
-        pagination: {
-            el: '.swiper-pagination',
-            clickable: true,
-        },
-    });
-</script>
+    <script>
+        const heroSlider = new Swiper('.heroSlider', {
+            loop: true,
+            effect: 'fade',
+            fadeEffect: { crossFade: true },
+            autoplay: {
+                delay: 3500,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+        });
+    </script>
 
 </body>
 
