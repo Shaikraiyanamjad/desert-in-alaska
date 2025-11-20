@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desert in Alaska - Heating & Cooling Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Top Bar -->
+    <div class="bg-[#4292bc] text-white py-2 px-4">
+        <div class="container mx-auto flex flex-wrap justify-between items-center text-sm">
+            <div class="flex flex-wrap gap-4">
+                <a href="tel:313-995-3255" class="hover:text-blue-400 transition"><i
+                        class="fas fa-phone mr-2"></i>313-995-3255</a>
+                <a href="mailto:info@desertinalaska.com" class="hover:text-blue-400 transition"><i
+                        class="fas fa-envelope mr-2"></i>info@desertinalaska.com</a>
+            </div>
+            <div class="text-gray-300">
+                <i class="far fa-clock mr-2"></i>Mon - Sat: 8:00 AM - 6:00 PM
+            </div>
+        </div>
+    </div>
+
+    <!-- Header/Navigation -->
+    <header class="bg-white/80 backdrop-blur-md shadow-lg sticky top-0 z-50">
+    <nav class="container mx-auto px-4 py-4">
+        <div class="flex justify-between items-center">
+
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <img src="./images/logo/logo.png" alt="Desert in Alaska" class="h-16 drop-shadow-md hover:scale-105 transition-transform duration-300">
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8">
+
+                <a href="#home" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Home</a>
+                <a href="#about" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">About</a>
+                <a href="#services" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Services</a>
+                <a href="#products" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Products</a>
+                <a href="#testimonials" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Testimonials</a>
+                <a href="#blog" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Blog</a>
+                <a href="#contact" class="nav-link text-[#804534] hover:text-[#4292bc] font-medium transition duration-300 hover:scale-105">Contact</a>
+
+                <!-- Cart Button -->
+                <button onclick="toggleCart()"
+                    class="relative bg-[#4292bc] text-white px-4 py-2 rounded-lg hover:bg-[#111827] transition shadow-md hover:shadow-lg transform hover:-translate-y-1">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount"
+                        class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold shadow-md">0</span>
+                </button>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button onclick="toggleMobileMenu()" class="lg:hidden text-gray-700 hover:text-[#4292bc] transition">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden mt-4 pb-4 bg-white/90 backdrop-blur-md rounded-lg shadow-md p-4 space-y-2">
+
+            <a href="#home" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Home</a>
+            <a href="#about" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">About</a>
+            <a href="#services" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Services</a>
+            <a href="#products" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Products</a>
+            <a href="#testimonials" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Testimonials</a>
+            <a href="#blog" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Blog</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-[#4292bc] transition">Contact</a>
+        </div>
+    </nav>
+</header>
+
+
+    <!-- Hero Section -->
+ <section class="relative h-screen w-full overflow-hidden">
+
+    <!-- Slider -->
+    <div class="swiper heroSlider h-full">
+
+        <div class="swiper-wrapper">
+
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+                <div class="relative h-screen bg-cover bg-center flex items-center"
+                    style="background-image: url('./images/slider-imgs/banner3.jpg')">
+                    
+                    <div class="absolute inset-0 bg-black/50"></div>
+
+                    <div class="relative z-10 container mx-auto px-6 text-white">
+                        <h1 class="text-4xl md:text-6xl font-bold mb-4">Your Comfort is Our Priority</h1>
+                        <p class="text-lg md:text-2xl mb-6">Heating & Cooling Solutions Since 1997</p>
+
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#contact"
+                               class="bg-white text-[#111827] px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+                                Get Free Quote
+                            </a>
+
+                            <a href="#services"
+                               class="border border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-[#111827] transition">
+                                Our Services
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+                <div class="relative h-screen bg-cover bg-center flex items-center"
+                    style="background-image: url('./images/slider-imgs/banner1.jpg')">
+
+                    <div class="absolute inset-0 bg-black/50"></div>
+
+                    <div class="relative z-10 container mx-auto px-6 text-white">
+                        <h1 class="text-4xl md:text-6xl font-bold mb-4">Reliable HVAC Installation</h1>
+                        <p class="text-lg md:text-2xl mb-6">Fast, Trusted & Affordable</p>
+
+                        <a href="#contact"
+                           class="bg-[#4292bc] px-6 py-3 rounded-lg font-semibold hover:bg-[#111827] transition">
+                            Schedule Today
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+                <div class="relative h-screen bg-cover bg-center flex items-center"
+                    style="background-image: url('./images/slider-imgs/banner2.jpg')">
+
+                    <div class="absolute inset-0 bg-black/50"></div>
+
+                    <div class="relative z-10 container mx-auto px-6 text-white">
+                        <h1 class="text-4xl md:text-6xl font-bold mb-4">Emergency HVAC Repair</h1>
+                        <p class="text-lg md:text-2xl mb-6">Available 24/7 – Call Anytime</p>
+
+                        <a href="#contact"
+                           class="bg-white text-[#111827] px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination"></div>
+    </div>
+
+</section>
+
+
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">About Desert in Alaska</h2>
+                <div class="w-24 h-1 bg-[#4292bc] mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800" alt="HVAC Team"
+                        class="rounded-2xl shadow-2xl">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-[#111827] mb-6">Excellence Since 1997</h3>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">Located in the heart of Metro Detroit, Desert
+                        in Alaska Corp has excelled in providing reliable heating and cooling services and heating and
+                        cooling products since 1997.</p>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">We pride ourselves on delivering exceptional
+                        service, quality products, and customer satisfaction that keeps our clients comfortable
+                        year-round.</p>
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-[#4292bc] mb-2">25+</div>
+                            <div class="text-gray-600">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-[#4292bc] mb-2">5K+</div>
+                            <div class="text-gray-600">Happy Clients</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-[#4292bc] mb-2">100%</div>
+                            <div class="text-gray-600">Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Our Services</h2>
+                <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Comprehensive heating and cooling solutions for your
+                    home and business</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-snowflake text-3xl text-[#4292bc]"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#111827] mb-4">AC Installation & Repair</h3>
+                    <p class="text-gray-600 mb-4">Professional air conditioning installation, maintenance, and emergency
+                        repair services.</p>
+                    <a href="#contact" class="text-[#4292bc] font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-fire text-3xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#111827] mb-4">Heating Services</h3>
+                    <p class="text-gray-600 mb-4">Expert furnace installation, repair, and maintenance to keep you warm
+                        all winter.</p>
+                    <a href="#contact" class="text-[#4292bc] font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-3xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#111827] mb-4">Maintenance Plans</h3>
+                    <p class="text-gray-600 mb-4">Regular maintenance to ensure optimal performance and extend equipment
+                        lifespan.</p>
+                    <a href="#contact" class="text-[#4292bc] font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-wind text-3xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#111827] mb-4">Air Quality Solutions</h3>
+                    <p class="text-gray-600 mb-4">Improve indoor air quality with our advanced filtration and
+                        purification systems.</p>
+                    <a href="#contact" class="text-[#4292bc] font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-thermometer-half text-3xl text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#111827] mb-4">Thermostat Installation</h3>
+                    <p class="text-gray-600 mb-4">Smart thermostat installation for energy efficiency and remote
+                        control.</p>
+                    <a href="#contact" class="text-[#4292bc] font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-clock text-3xl text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#111827] mb-4">Emergency Services</h3>
+                    <p class="text-gray-600 mb-4">24/7 emergency HVAC services when you need us most.</p>
+                    <a href="#contact" class="text-[#4292bc] font-semibold hover:underline">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+  <section id="products" class="py-2 md:py-2 lg:py-3 text-xs md:text-sm0 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Our Products</h2>
+      <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
+      <p class="text-gray-600 text-lg max-w-2xl mx-auto">High-quality HVAC equipment and accessories</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      <!-- Product 1 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/eco-cool.jpg" alt="AC Unit" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Central AC Unit</h3>
+          <p class="text-gray-600 mb-4 text-sm">High-efficiency central air conditioning system</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$2,499</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/gas-furnace.jpg" alt="Furnace" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Gas Furnace</h3>
+          <p class="text-gray-600 mb-4 text-sm">Energy-efficient gas heating system</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$1,899</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/thermostat.jpg" alt="Thermostat" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Smart Thermostat</h3>
+          <p class="text-gray-600 mb-4 text-sm">WiFi-enabled programmable thermostat</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$249</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/air-purifier.jpg" alt="Air Purifier" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Air Purifier</h3>
+          <p class="text-gray-600 mb-4 text-sm">Advanced filtration system for cleaner indoor air</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$349</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 1 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/eco-cool.jpg" alt="AC Unit" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Central AC Unit</h3>
+          <p class="text-gray-600 mb-4 text-sm">High-efficiency central air conditioning system</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$2,499</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/gas-furnace.jpg" alt="Furnace" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Gas Furnace</h3>
+          <p class="text-gray-600 mb-4 text-sm">Energy-efficient gas heating system</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$1,899</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/thermostat.jpg" alt="Thermostat" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Smart Thermostat</h3>
+          <p class="text-gray-600 mb-4 text-sm">WiFi-enabled programmable thermostat</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$249</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="bg-white border-2 border-gray-200 rounded-2xl overflow-hidden card-hover shadow-sm hover:shadow-xl transition">
+        <img src="./images/products/air-purifier.jpg" alt="Air Purifier" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-[#111827] mb-2">Air Purifier</h3>
+          <p class="text-gray-600 mb-4 text-sm">Advanced filtration system for cleaner indoor air</p>
+          <div class="text-3xl font-bold text-[#4292bc] mb-4">$349</div>
+          <div class="flex gap-2">
+            <button class="flex-1 bg-[#4292bc] text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-[#111827] transition">Add to Cart</button>
+            <button class="flex-1 bg-green-600 text-white py-2 md:py-2 lg:py-3 text-xs md:text-sm rounded-lg hover:bg-green-700 transition">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gradient-to-br from-[#4292bc] to-[#804534]">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">What Our Clients Say</h2>
+      <div class="w-24 h-1 bg-white mx-auto"></div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Card 1 -->
+      <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
+        <div class="flex items-center mb-4 text-yellow-400 text-lg">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-600 mb-6 italic">"Desert in Alaska installed our new AC system and the service was exceptional. Professional, punctual, and reasonably priced. Highly recommend!"</p>
+        <div class="flex items-center">
+          <div class="w-12 h-12 bg-[#4292bc] rounded-full flex items-center justify-center text-white font-bold mr-4">JD</div>
+          <div>
+            <div class="font-bold text-[#111827]">John Davis</div>
+            <div class="text-gray-500 text-sm">Homeowner</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
+        <div class="flex items-center mb-4 text-yellow-400 text-lg">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-600 mb-6 italic">"Fast response time for emergency furnace repair. They had us up and running in no time. Great customer service!"</p>
+        <div class="flex items-center">
+          <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold mr-4">SM</div>
+          <div>
+            <div class="font-bold text-[#111827]">Sarah Martinez</div>
+            <div class="text-gray-500 text-sm">Business Owner</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition">
+        <div class="flex items-center mb-4 text-yellow-400 text-lg">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-600 mb-6 italic">"Been using Desert in Alaska for years. Their maintenance plans keep our HVAC system running perfectly. Trustworthy and reliable!"</p>
+        <div class="flex items-center">
+          <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold mr-4">RW</div>
+          <div>
+            <div class="font-bold text-[#111827]">Robert Williams</div>
+            <div class="text-gray-500 text-sm">Property Manager</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Latest Blog Posts</h2>
+      <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
+      <p class="text-gray-600 text-lg max-w-2xl mx-auto">Tips, news, and insights about HVAC systems</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Blog 1 -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
+        <img src="./images/products/eco-cool.jpg" alt="Blog 1" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <div class="text-[#4292bc] text-sm font-semibold mb-2">November 15, 2025</div>
+          <h3 class="text-xl font-bold text-[#111827] mb-3">5 Signs Your Furnace Needs Maintenance</h3>
+          <p class="text-gray-600 mb-4">Learn the warning signs that indicate your furnace needs professional attention before winter arrives.</p>
+          <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
+        </div>
+      </article>
+
+      <!-- Blog 2 -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
+        <img src="./images/products/gas-furnace.jpg" alt="Blog 2" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <div class="text-[#4292bc] text-sm font-semibold mb-2">November 10, 2025</div>
+          <h3 class="text-xl font-bold text-[#111827] mb-3">How to Improve Home Energy Efficiency</h3>
+          <p class="text-gray-600 mb-4">Simple tips to reduce energy consumption and lower your utility bills this winter season.</p>
+          <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
+        </div>
+      </article>
+
+      <!-- Blog 3 -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition card-hover">
+        <img src="./images/products/thermostat.jpg" alt="Blog 3" class="w-full h-64 md:h-56 object-cover" />
+        <div class="p-6">
+          <div class="text-[#4292bc] text-sm font-semibold mb-2">November 5, 2025</div>
+          <h3 class="text-xl font-bold text-[#111827] mb-3">The Benefits of Smart Thermostats</h3>
+          <p class="text-gray-600 mb-4">Discover how upgrading to a smart thermostat can save money and improve comfort.</p>
+          <a href="#" class="text-[#4292bc] font-semibold hover:underline">Read More →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#111827] mb-4">Get in Touch</h2>
+                <div class="w-24 h-1 bg-[#4292bc] mx-auto mb-4"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Have questions? We're here to help!</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <form onsubmit="handleSubmit(event)" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                            <input type="text" required
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#4292bc] focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                            <input type="email" required
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#4292bc] focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                            <input type="tel" required
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#4292bc] focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Service Needed</label>
+                            <select
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#4292bc] focus:outline-none transition">
+                                <option>AC Installation</option>
+                                <option>Heating Repair</option>
+                                <option>Maintenance</option>
+                                <option>Emergency Service</option>
+                                <option>Product Purchase</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                            <textarea rows="4" required
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#4292bc] focus:outline-none transition"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-[#4292bc] text-white py-4 rounded-lg font-semibold hover:bg-[#111827] transition transform hover:scale-105">Send
+                            Message</button>
+                    </form>
+                </div>
+                <div>
+                    <div class="bg-gradient-to-br from-[#4292bc] to-[#804534] text-white p-8 rounded-2xl mb-6">
+                        <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold mb-1">Address</div>
+                                    <div class="text-blue-100">11402 Schaefer Hwy, Detroit MI 48227</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold mb-1">Phone</div>
+                                    <a href="tel:313-995-3255" class="text-blue-100 hover:text-white">313-995-3255</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold mb-1">Email</div>
+                                    <a href="mailto:info@desertinalaska.com"
+                                        class="text-blue-100 hover:text-white">info@desertinalaska.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-clock text-2xl mr-4 mt-1"></i>
+                                <div>
+                                    <div class="font-semibold mb-1">Business Hours</div>
+                                    <div class="text-blue-100">Mon - Sat: 8:00 AM - 6:00 PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-100 p-4 rounded-2xl">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2950.8976832384753!2d-83.1556!3d42.3862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDIzJzEwLjMiTiA4M8KwMDknMjAuMiJX!5e0!3m2!1sen!2sus!4v1234567890"
+                            width="100%" height="300" style="border:0; border-radius: 1rem;" allowfullscreen=""
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <img src="./images/logo/logo.png" alt="Desert in Alaska"
+                        class="h-16 mb-4 ">
+                    <p class="text-gray-400 mb-4">Your trusted HVAC partner since 1997. Excellence in heating and
+                        cooling solutions.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-[#4292bc] rounded-full flex items-center justify-center hover:bg-[#111827] transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-[#4292bc] rounded-full flex items-center justify-center hover:bg-[#111827] transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-[#4292bc] rounded-full flex items-center justify-center hover:bg-[#111827] transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-[#4292bc] rounded-full flex items-center justify-center hover:bg-[#111827] transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="#products" class="text-gray-400 hover:text-white transition">Products</a></li>
+                        <li><a href="#blog" class="text-gray-400 hover:text-white transition">Blog</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Our Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">AC Installation</a>
+                        </li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Heating Repair</a>
+                        </li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Maintenance Plans</a>
+                        </li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Air Quality</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Emergency Service</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Subscribe to get special offers and HVAC tips!</p>
+                    <form onsubmit="handleNewsletter(event)" class="flex">
+                       <input 
+        type="email" 
+        placeholder="Your email"
+        class="flex-1 min-w-0 px-4 py-2 rounded-l-lg text-[#111827] focus:outline-none"
+    >
+    <button 
+        type="submit" 
+        class="flex-shrink-0 bg-[#4292bc] px-4 py-2 rounded-r-lg hover:bg-[#111827] transition"
+    >
+        <i class="fas fa-paper-plane"></i>
+    </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-[#111827] pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Desert in Alaska Corp. All rights reserved. | Serving Metro Detroit since 1997</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="sticky top-0 bg-white border-b p-6 flex justify-between items-center">
+                <h3 class="text-2xl font-bold text-[#111827]">Shopping Cart</h3>
+                <button onclick="toggleCart()" class="text-gray-600 hover:text-[#111827] text-2xl">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="cartItems" class="p-6">
+                <p class="text-gray-600 text-center py-8">Your cart is empty</p>
+            </div>
+            <div class="sticky bottom-0 bg-gray-50 border-t p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <span class="text-xl font-bold text-[#111827]">Total:</span>
+                    <span id="cartTotal" class="text-2xl font-bold text-[#4292bc]">$0</span>
+                </div>
+                <button onclick="checkout()"
+                    class="w-full bg-green-600 text-white py-4 rounded-lg font-semibold hover:bg-green-700 transition">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+    <!-- /* slider  */ -->
+     <script>
+    const heroSlider = new Swiper('.heroSlider', {
+        loop: true,
+        effect: 'fade',
+        fadeEffect: { crossFade: true },
+        autoplay: {
+            delay: 3500,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+    });
+</script>
+
+</body>
+
+</html>
